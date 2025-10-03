@@ -1,0 +1,23 @@
+{
+  "name": "agent-genai",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run index.js"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@langchain/community": "^0.3.57",
+    "@langchain/core": "^0.3.78",
+    "@langchain/groq": "^0.2.4",
+    "@langchain/langgraph": "^0.4.9",
+    "@langchain/openai": "^0.6.14",
+    "@langchain/tavily": "^0.1.5"
+  }
+}
